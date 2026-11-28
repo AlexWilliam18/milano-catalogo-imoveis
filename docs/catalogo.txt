@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 28/11/2026. Total: 92 imóveis.
+Atualizado em: 28/11/2026. Total: 91 imóveis.
 
 ============================================================
 Imóvel Cód. 53 — Casa à venda no bairro Campo Belo, Jacutinga/MG
@@ -1911,33 +1911,6 @@ TERRENO: 312,5 m² (12,5 m x 25 m)
 💰
 VALOR: R$ 640.000,00
 Fim do imóvel Cód. I9Z346.
-============================================================
-Imóvel Cód. I9Z203 — Galpão / Barracão para alugar no bairro Jardim Dea, Jacutinga/MG
-Código: I9Z203
-Tipo: Galpão / Barracão
-Finalidade: Aluguel
-Bairro: Jardim Dea
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 3.500,00/mês
-Área construída: 240 m²
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z203
-Descrição (imóvel Cód. I9Z203, bairro Jardim Dea):
-BARRACÃO:
-ÁREA DE 240M²;
-ESCRITÓRIO E SALA DE DESENVOLVIMENTO
-;
-COZINHA
-;
-02 BANHEIROS;
-INSTALAÇÃO COMPLETA PARA MALHARIA: PARTE ELÉTRICA, HIDRÁULICA.
-CASA AOS FUNDOS:
-ÁREA DE 55M²:
-01 QUARTO;
-SALA
-COZINHA;
-BANHEIRO;
-ÁREA DE SERVIÇO.
-Fim do imóvel Cód. I9Z203.
 ============================================================
 Imóvel Cód. I9Z273 — Galpão / Barracão para alugar no bairro Jardim Dea, Jacutinga/MG
 Código: I9Z273
