@@ -1,5 +1,5 @@
 {
- "atualizado": "01/12/2026",
+ "atualizado": "02/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
  "total": 93,
  "imoveis": [
@@ -374,7 +374,7 @@
    "bairro": "Centro",
    "cidade": "Jacutinga/MG",
    "valor_venda": null,
-   "valor_aluguel": "R$ 4.000,00/mês",
+   "valor_aluguel": "R$ 3.000,00/mês",
    "quartos": null,
    "suites": "4",
    "banheiros": null,
@@ -382,7 +382,7 @@
    "area_total": null,
    "area_construida": null,
    "itens": [],
-   "descricao": "🏡 Imóvel amplo, moderno e muito bem estruturado, ideal para quem busca conforto e sofisticação, contendo:\n• 04 quartos, todos suítes (sendo 02 com guarda-roupa embutido);\n• Sala espaçosa;\n• Lavabo;\n• Cozinha com móveis planejados;\n• Sala de jantar;\n• Área de serviço;\n• Banheiro externo;\n• Garagem coberta para 02 veículos.\n✨ Excelente opção para quem valoriza conforto, organização e ambientes bem planejados.\n💰\nValor do aluguel: R$ 4.000,00\n📞 Entre em contato com nossa imobiliária para mais informações",
+   "descricao": "🏡 Imóvel amplo, moderno e muito bem estruturado, ideal para quem busca conforto e sofisticação, contendo:\n• 04 quartos, todos suítes (sendo 02 com guarda-roupa embutido);\n• Sala espaçosa;\n• Lavabo;\n• Cozinha com móveis planejados;\n• Sala de jantar;\n• Área de serviço;\n• Banheiro externo;\n• Garagem coberta para 02 veículos.\n✨ Excelente opção para quem valoriza conforto, organização e ambientes bem planejados.\n💰\nValor do aluguel: R$ 3.000,00\n📞 Entre em contato com nossa imobiliária para mais informações",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z272",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-centro-jacutinga-locacao-id-28"
   },
@@ -1196,27 +1196,6 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-flamboyant-jacutinga-locacao-id-156"
   },
   {
-   "codigo": "78",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Flamboyant",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 1.500,00/mês",
-   "quartos": "2",
-   "suites": "1",
-   "banheiros": "2",
-   "vagas": "1",
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏡\nCasa para locação\nÓtima opção para quem busca conforto e praticidade! O imóvel conta com ambientes bem distribuídos, oferecendo tudo o que você precisa para o dia a dia.\nCaracterísticas do imóvel:\n02 quartos, sendo 01 suíte;\nSala;\nCozinha;\nBanheiro social;\nÁrea de serviço;\nGaragem coberta.\n💰\nValor da locação: R$ 1.500,00 + IPTU.",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=78",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-flamboyant-jacutinga-locacao-id-161"
-  },
-  {
    "codigo": "I9Z117",
    "tipo": "Casa",
    "finalidades": [
@@ -1386,6 +1365,29 @@
    "descricao": "🏡\nCASA À VENDA – R$ 320.000,00\n•\n03 QUARTOS\n•\nSALA\n•\nCOZINHA\n•\nBANHEIRO\n•\nGARAGEM COBERTA\n🚗\n•\nÁREA DE SERVIÇO\n💰\nVALOR: R$ 320.000,00",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z340",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-jardim-colina-jacutinga-venda-id-69"
+  },
+  {
+   "codigo": "I9Z344",
+   "tipo": "Casa",
+   "finalidades": [
+    "Venda"
+   ],
+   "bairro": "Jardim Colina",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": "R$ 370.000,00",
+   "valor_aluguel": null,
+   "quartos": "3",
+   "suites": null,
+   "banheiros": "1",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [
+    "Armários na Cozinha"
+   ],
+   "descricao": "🏡\nCASA À VENDA – R$ 370.000,00\n•\n03 DORMITÓRIOS, SENDO 01 COM MÓVEIS PLANEJADOS\n•\nSALA ACONCHEGANTE\n•\nCOZINHA COM MÓVEIS PLANEJADOS\n•\nBANHEIRO\n•\nÁREA DE SERVIÇO\n•\nESPAÇO COM CHURRASQUEIRA\n🔥\n•\nGARAGEM COBERTA PARA 02 AUTOMÓVEIS\n🚗\n✨ Um imóvel aconchegante e funcional, ideal para quem busca conforto e praticidade.\n💰\nVALOR: R$ 370.000,00",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z344",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-jardim-colina-jacutinga-venda-id-73"
   },
   {
    "codigo": "16",
