@@ -1,8 +1,29 @@
 {
- "atualizado": "02/12/2026",
+ "atualizado": "03/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 93,
+ "total": 96,
  "imoveis": [
+  {
+   "codigo": "82",
+   "tipo": "Casa",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Bom Conselho",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.100,00/mês",
+   "quartos": "2",
+   "suites": null,
+   "banheiros": "1",
+   "vagas": "1",
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏡\nIMÓVEL PARA LOCAÇÃO!\nO imóvel conta com:\n. 02 quartos;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço coberta;\n. Garagem;\n. Quintal.\n💰\nVALOR DO ALUGUEL: R$ 1.100,00",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=82",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-bom-conselho-jacutinga-locacao-id-165"
+  },
   {
    "codigo": "53",
    "tipo": "Casa",
@@ -1006,6 +1027,27 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-coronel-renno-jacutinga-locacao-id-160"
   },
   {
+   "codigo": "84",
+   "tipo": "Casa",
+   "finalidades": [
+    "Venda"
+   ],
+   "bairro": "Coronel Renno",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": "R$ 850.000,00",
+   "valor_aluguel": null,
+   "quartos": "3",
+   "suites": "1",
+   "banheiros": "2",
+   "vagas": "2",
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏡\nSEU NOVO LAR ESTÁ AQUI!\nSe você procura uma casa moderna, espaçosa e com acabamento de alto padrão, essa é uma oportunidade imperdível em Jacutinga – MG! 💚\n✨\nSão 180m² de construção em um terreno de 250m²\n, com ambientes planejados para oferecer conforto e praticidade:\n▪️ 3 quartos, sendo 1 suíte com closet;\n▪️ Sala integrada à cozinha americana;\n▪️ Escritório;\n▪️ Banheiro social;\n▪️ Lavanderia;\n▪️ Cômodo nos fundos;\n▪️ Área gourmet com churrasqueira e banheiro;\n▪️ Garagem coberta para 2 carros.\n💰\nValor: R$ 850.000,00\n📲 Entre em contato com a Milano Imóveis e agende sua visita!",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=84",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-coronel-renno-jacutinga-venda-id-167"
+  },
+  {
    "codigo": "38",
    "tipo": "Galpão / Barracão",
    "finalidades": [
@@ -1196,6 +1238,29 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-flamboyant-jacutinga-locacao-id-156"
   },
   {
+   "codigo": "83",
+   "tipo": "Casa",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Flamboyant",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.500,00/mês",
+   "quartos": "2",
+   "suites": null,
+   "banheiros": "2",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [
+    "Quintal"
+   ],
+   "descricao": "🏠 Casa para Locação\nCaracterísticas do imóvel:\n2 quartos;\n2 banheiros;\nSala;\nCozinha americana;\nÁrea de serviço coberta;\nQuintal;\nEntrada para carro. 🚘\nValor do aluguel: R$1.500,00\nEntre em contato para mais informações.",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=83",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-flamboyant-jacutinga-locacao-id-166"
+  },
+  {
    "codigo": "I9Z117",
    "tipo": "Casa",
    "finalidades": [
@@ -1247,7 +1312,7 @@
    "bairro": "Flamboyant",
    "cidade": "Jacutinga/MG",
    "valor_venda": null,
-   "valor_aluguel": "R$ 1.400,00/mês",
+   "valor_aluguel": "R$ 1.350,00/mês",
    "quartos": "2",
    "suites": null,
    "banheiros": "2",
@@ -1257,7 +1322,7 @@
    "itens": [
     "Quintal"
    ],
-   "descricao": "🏠 Casa para Locação\nCaracterísticas do imóvel:\n2 quartos;\n2 banheiros;\nSala;\nCozinha americana;\nÁrea de serviço coberta;\nQuintal;\nEntrada para carro. 🚘\nValor do aluguel: R$1.400,00\nEntre em contato para mais informações.",
+   "descricao": "🏠 Casa para Locação\nCaracterísticas do imóvel:\n2 quartos;\n2 banheiros;\nSala;\nCozinha americana;\nÁrea de serviço coberta;\nQuintal;\nEntrada para carro. 🚘\nValor do aluguel: R$1.350,00\nEntre em contato para mais informações.",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z293",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-flamboyant-jacutinga-locacao-id-36"
   },
