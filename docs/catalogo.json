@@ -1,7 +1,7 @@
 {
  "atualizado": "04/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 96,
+ "total": 97,
  "imoveis": [
   {
    "codigo": "82",
@@ -387,6 +387,27 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-centro-jacutinga-locacao-id-164"
   },
   {
+   "codigo": "85",
+   "tipo": "Casa",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Centro",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 890,00/mês",
+   "quartos": "1",
+   "suites": null,
+   "banheiros": "1",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏡\nImóvel para locação!\nO imóvel conta com duas casas, cada uma com:\nCasa da frente:\n. 01 quarto;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço compartilhada.\n💰\nAluguel: R$ 890,00\nCasa dos fundos:\n. 01 quarto;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço compartilhada.\n💰\nAluguel: R$ 890,00\n📲 Entre em contato com a Milano Imóveis",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=85",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-1-quartos-centro-jacutinga-locacao-id-168"
+  },
+  {
    "codigo": "I9Z272",
    "tipo": "Casa",
    "finalidades": [
@@ -448,31 +469,6 @@
    "descricao": "🏡 CASA À VENDA\nUm imóvel amplo e confortável, ideal para quem valoriza\nespaço, praticidade e ambientes bem distribuídos\n.\n✨\nO imóvel oferece:\n03 quartos\n02 salas\nCozinha\nBanheiro social\nGaragem coberta\nÁrea de serviço\n01 pequeno quarto nos fundos\n💰\nValor: R$ 800.000,00\nEntre em contato para mais informações e agende sua visita.",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z337",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-centro-jacutinga-venda-id-66"
-  },
-  {
-   "codigo": "I9Z348",
-   "tipo": "Casa",
-   "finalidades": [
-    "Venda"
-   ],
-   "bairro": "Centro",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": "R$ 580.000,00",
-   "valor_aluguel": null,
-   "quartos": "3",
-   "suites": "1",
-   "banheiros": "2",
-   "vagas": "1",
-   "area_total": null,
-   "area_construida": null,
-   "itens": [
-    "Ar Condicionado",
-    "Área de Lazer",
-    "Armários na Cozinha"
-   ],
-   "descricao": "✨\nSofisticação, conforto e elegância em um só lugar!\nUma casa de alto padrão, com excelente acabamento, ambientes modernos e planejada para oferecer conforto e qualidade de vida para toda a família.\n•\n03 QUARTOS, SENDO 01 SUÍTE COM AR-CONDICIONADO\n•\nSALA DE ESTAR AMPLA E ACONCHEGANTE\n•\nCOZINHA COM ARMÁRIOS PLANEJADOS\n•\nBANHEIRO SOCIAL\n•\nGARAGEM COBERTA\n🚗\n•\nÁREA GOURMET\n•\nJARDIM\n🌿\n•\nILUMINAÇÃO MODERNA EM TODOS OS AMBIENTES\nUm imóvel que reúne\nconforto, funcionalidade e excelente padrão de acabamento\n, pronto para receber você e sua família.\n📞\nEntre em contato e agende sua visita!",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z348",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-centro-jacutinga-venda-id-77"
   },
   {
    "codigo": "59",
@@ -1994,6 +1990,27 @@
    "descricao": "🏡 IMÓVEL PARA LOCAÇÃO\n. 02 quartos;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço coberta;\n. Garagem coberta;\n. Quintal.\n💰 VALOR: R$ 1.350,00 (IPTU INCLUSO).",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=80",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-vale-das-primaveras-jacutinga-locacao-id-163"
+  },
+  {
+   "codigo": "86",
+   "tipo": "Casa",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Vale das Primaveras",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.250,00/mês",
+   "quartos": "2",
+   "suites": null,
+   "banheiros": "1",
+   "vagas": "2",
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏡\nImóvel disponível para locação!\nO imóvel conta com:\n. 02 quartos;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço coberta;\n. Garagem coberta para 02 carros.\n💰\nValor do aluguel: R$ 1.250,00\n📲 Entre em contato com a Milano Imóveis",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=86",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-vale-das-primaveras-jacutinga-locacao-id-169"
   },
   {
    "codigo": "I9Z312",
