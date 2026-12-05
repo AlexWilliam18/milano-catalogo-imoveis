@@ -324,27 +324,6 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-centro-jacutinga-locacao-id-108"
   },
   {
-   "codigo": "43",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Centro",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 1.680,00/mês",
-   "quartos": "2",
-   "suites": "1",
-   "banheiros": "2",
-   "vagas": "1",
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏡\nEXCLUSIVIDADE MILANO IMÓVEIS\n✨\nIMÓVEL DISPONÍVEL PARA LOCAÇÃO\n📍\nCentro – Rua Educandário, nº 971\nO imóvel conta com:\n•\n02 quartos, sendo 01 suíte\n• Sala\n• Cozinha\n• Banheiro social\n• Área de serviço\n• Quintal com\nchurrasqueira, bancada e pia\n• Entrada para carro\n💰\nValor do aluguel: R$ 1.600,00\nUm imóvel completo, com espaço para aproveitar bons momentos em família e uma localização privilegiada!\n📲\nEntre em contato com a Milano Imóveis",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=43",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-centro-jacutinga-locacao-id-126"
-  },
-  {
    "codigo": "7",
    "tipo": "Casa",
    "finalidades": [
@@ -708,6 +687,27 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-155"
   },
   {
+   "codigo": "88",
+   "tipo": "Loja / Ponto comercial",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Centro",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 890,00/mês",
+   "quartos": null,
+   "suites": null,
+   "banheiros": "1",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏢\nSala comercial disponível para locação!\nO imóvel conta com:\n. Sala comercial;\n. 01 banheiro.\n💰\nValor do aluguel: R$ 890,00\n💚",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=88",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-171"
+  },
+  {
    "codigo": "I9Z204",
    "tipo": "Loja / Ponto comercial",
    "finalidades": [
@@ -1044,6 +1044,31 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-coronel-renno-jacutinga-venda-id-167"
   },
   {
+   "codigo": "87",
+   "tipo": "Casa",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Coronel Rennó",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.800,00/mês",
+   "quartos": "2",
+   "suites": null,
+   "banheiros": "1",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [
+    "Piscina",
+    "Área de Lazer",
+    "Churrasqueira"
+   ],
+   "descricao": "🏡\nImóvel disponível para locação!\nO imóvel conta com:\n. 02 quartos;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço coberta;\n. Área de lazer com banheiro e churrasqueira;\n. Piscina.\n💰\nValor do aluguel: R$ 1.800,00\n💚",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=87",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-coronel-renno-jacutinga-locacao-id-170"
+  },
+  {
    "codigo": "38",
    "tipo": "Galpão / Barracão",
    "finalidades": [
@@ -1232,29 +1257,6 @@
    "descricao": "🏡\nCASA PARA LOCAÇÃO COM BARRACÃO!\nUma ótima oportunidade para quem busca espaço e praticidade!\nO imóvel conta com:\n• 03 quartos, sendo 01 suíte;\n• Sala;\n• Cozinha;\n• Banheiro social;\n• Área de serviço;\n• Quintal;\n• Barracão;\n• Garagem coberta.\n💰\nValor da locação: R$ 2.600,00\n📲 Entre em contato com a nossa equipe",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=73",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-flamboyant-jacutinga-locacao-id-156"
-  },
-  {
-   "codigo": "83",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Flamboyant",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 1.500,00/mês",
-   "quartos": "2",
-   "suites": null,
-   "banheiros": "2",
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [
-    "Quintal"
-   ],
-   "descricao": "🏠 Casa para Locação\nCaracterísticas do imóvel:\n2 quartos;\n2 banheiros;\nSala;\nCozinha americana;\nÁrea de serviço coberta;\nQuintal;\nEntrada para carro. 🚘\nValor do aluguel: R$1.500,00\nEntre em contato para mais informações.",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=83",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-flamboyant-jacutinga-locacao-id-166"
   },
   {
    "codigo": "I9Z117",
