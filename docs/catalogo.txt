@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 07/12/2026. Total: 97 imóveis.
+Atualizado em: 07/12/2026. Total: 102 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -65,6 +65,36 @@ Valor de venda: R$ 350.000,00
 Milano Imóveis
 e agende sua visita!
 Fim do imóvel Cód. 53.
+============================================================
+Imóvel Cód. 92 — Casa para alugar no bairro Campo Belo, Jacutinga/MG
+Código: 92
+Tipo: Casa
+Finalidade: Aluguel
+Bairro: Campo Belo
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 2.500,00/mês
+Quartos: 2
+Suítes: 1
+Banheiros: 2
+Vagas de garagem: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=92
+Descrição (imóvel Cód. 92, bairro Campo Belo):
+🏡
+Casa disponível para locação!
+O imóvel conta com ambientes espaçosos e ótima área externa, oferecendo conforto e praticidade para você e sua família.
+Características do imóvel:
+. 02 quartos, sendo 01 suíte;
+. Sala;
+. Cozinha;
+. Banheiro;
+. Área de serviço coberta;
+. Entrada para até 03 carros;
+. Área de luz;
+. Amplo quintal.
+💰
+Valor do aluguel: R$ 2.500,00
+📲 Entre em contato com a Milano Imóveis
+Fim do imóvel Cód. 92.
 ============================================================
 Imóvel Cód. I9Z13 — Casa à venda no bairro Campo Belo, Jacutinga/MG
 Código: I9Z13
@@ -641,6 +671,48 @@ Garagem coberta
 Valor: R$ 800.000,00
 Entre em contato para mais informações e agende sua visita.
 Fim do imóvel Cód. I9Z337.
+============================================================
+Imóvel Cód. I9Z348 — Casa à venda no bairro Centro, Jacutinga/MG
+Código: I9Z348
+Tipo: Casa
+Finalidade: Venda
+Bairro: Centro
+Cidade: Jacutinga/MG
+Valor de venda: R$ 580.000,00
+Quartos: 3
+Suítes: 1
+Banheiros: 2
+Vagas de garagem: 1
+Itens do imóvel: Ar Condicionado, Área de Lazer, Armários na Cozinha
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z348
+Descrição (imóvel Cód. I9Z348, bairro Centro):
+✨
+Sofisticação, conforto e elegância em um só lugar!
+Uma casa de alto padrão, com excelente acabamento, ambientes modernos e planejada para oferecer conforto e qualidade de vida para toda a família.
+•
+03 QUARTOS, SENDO 01 SUÍTE COM AR-CONDICIONADO
+•
+SALA DE ESTAR AMPLA E ACONCHEGANTE
+•
+COZINHA COM ARMÁRIOS PLANEJADOS
+•
+BANHEIRO SOCIAL
+•
+GARAGEM COBERTA
+🚗
+•
+ÁREA GOURMET
+•
+JARDIM
+🌿
+•
+ILUMINAÇÃO MODERNA EM TODOS OS AMBIENTES
+Um imóvel que reúne
+conforto, funcionalidade e excelente padrão de acabamento
+, pronto para receber você e sua família.
+📞
+Entre em contato e agende sua visita!
+Fim do imóvel Cód. I9Z348.
 ============================================================
 Imóvel Cód. 59 — Cobertura com 3 quartos, 1 vaga para locação no Centro, Jacutinga/MG para alugar no bairro Centro, Jacutinga/MG
 Código: 59
@@ -2538,6 +2610,30 @@ Um lugar incrível, com natureza, tranquilidade e vista privilegiada.
 📍 Aproveite a oportunidade de garantir seu espaço em um dos locais mais desejados da cidade!
 Fim do imóvel Cód. I9Z172.
 ============================================================
+Imóvel Cód. 91 — Casa para alugar no bairro São Luiz, Jacutinga/MG
+Código: 91
+Tipo: Casa
+Finalidade: Aluguel
+Bairro: São Luiz (também escrito Sao Luiz)
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 650,00/mês
+Quartos: 2
+Banheiros: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=91
+Descrição (imóvel Cód. 91, bairro São Luiz):
+🏡
+Imóvel para locação!
+O imóvel conta com:
+. 02 quartos;
+. Sala;
+. Cozinha;
+. Banheiro;
+. Área de serviço;
+. Pequeno quintal.
+💰
+Valor do aluguel: R$ 650,00
+Fim do imóvel Cód. 91.
+============================================================
 Imóvel Cód. 11 — Chácara à venda no bairro São Luiz, Jacutinga/MG
 Código: 11
 Tipo: Chácara
@@ -2568,6 +2664,62 @@ Um lugar perfeito para morar, descansar e aproveitar momentos especiais com a fa
 📲
 Entre em contato para mais informações e agende uma visita!
 Fim do imóvel Cód. 11.
+============================================================
+Imóvel Cód. 89 — Casa para alugar no bairro Vale das Montanhas, Jacutinga/MG
+Código: 89
+Tipo: Casa
+Finalidade: Aluguel
+Bairro: Vale das Montanhas
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 1.600,00/mês
+Quartos: 2
+Suítes: 1
+Banheiros: 2
+Vagas de garagem: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=89
+Descrição (imóvel Cód. 89, bairro Vale das Montanhas):
+🏡
+Imóvel para locação!
+Se você procura conforto e praticidade, este imóvel é uma ótima opção!
+O imóvel conta com:
+02 quartos, sendo 01 suíte;
+Banheiro social;
+Sala;
+Cozinha;
+Garagem coberta;
+Área de serviço coberta.
+💰
+Valor do aluguel: R$ 1.600,00
+Entre em contato com a Milano Imóveis
+Fim do imóvel Cód. 89.
+============================================================
+Imóvel Cód. 90 — Casa para alugar no bairro Vale das Montanhas, Jacutinga/MG
+Código: 90
+Tipo: Casa
+Finalidade: Aluguel
+Bairro: Vale das Montanhas
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 1.600,00/mês
+Quartos: 2
+Suítes: 1
+Banheiros: 2
+Vagas de garagem: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=90
+Descrição (imóvel Cód. 90, bairro Vale das Montanhas):
+🏡
+Imóvel para locação!
+Se você procura conforto e praticidade, este imóvel é uma ótima opção!
+O imóvel conta com:
+02 quartos, sendo 01 suíte;
+Banheiro social;
+Sala;
+Cozinha;
+Garagem coberta;
+Área de serviço coberta.
+💰
+Valor do aluguel: R$ 1.600,00
+Entre em contato com a Milano Imóveis
+Fim do imóvel Cód. 90.
 ============================================================
 Imóvel Cód. 79 — Casa para alugar no bairro Vale das Primaveras, Jacutinga/MG
 Código: 79
