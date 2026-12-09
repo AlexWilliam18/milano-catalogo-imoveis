@@ -1,7 +1,7 @@
 {
  "atualizado": "08/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 102,
+ "total": 104,
  "imoveis": [
   {
    "codigo": "82",
@@ -752,6 +752,27 @@
    "descricao": "🏢\nSala comercial disponível para locação!\nO imóvel conta com:\n. Sala comercial;\n. 01 banheiro.\n💰\nValor do aluguel: R$ 890,00\n💚",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=88",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-171"
+  },
+  {
+   "codigo": "94",
+   "tipo": "Loja / Ponto comercial",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Centro",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.500,00/mês",
+   "quartos": null,
+   "suites": null,
+   "banheiros": "1",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "SALA COMERCIAL PARA LOCAÇÃO!\n🏢\nO imóvel conta com:\nSala comercial;\nCozinha;\nBanheiro.\n💰\nValor do aluguel: R$ 1.500,00\nEntre em contato com a Milano Imóveis",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=94",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-177"
   },
   {
    "codigo": "I9Z204",
@@ -1560,6 +1581,27 @@
    "descricao": "🏡\nCASA À VENDA – R$ 640.000,00\nCASA DA FRENTE\n•\n03 QUARTOS\n•\nSALA AMPLA\n•\nCOZINHA\n•\nBANHEIRO\n•\nÁREA DE SERVIÇO COBERTA\n•\nCÔMODO EXTERNO COM BANHEIRO\n•\nGARAGEM COBERTA PARA 04 VEÍCULOS\n🚗\n•\nÁREA CONSTRUÍDA: 100 m²\nCASA DOS FUNDOS\n•\n01 QUARTO\n•\nSALA\n•\nCOZINHA\n•\nBANHEIRO\n•\nÁREA CONSTRUÍDA: 42 m²\n•\nENTRADA INDEPENDENTE\n•\nÁGUA E ENERGIA INDEPENDENTES\n💰\nA CASA DOS FUNDOS JÁ ESTÁ ALUGADA\ngarantindo uma renda mensal.\n📐\nTERRENO: 312,5 m² (12,5 m x 25 m)\n💰\nVALOR: R$ 640.000,00",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z346",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-jardim-dea-jacutinga-venda-id-75"
+  },
+  {
+   "codigo": "93",
+   "tipo": "Galpão / Barracão",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Jardim Déa",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.200,00/mês",
+   "quartos": null,
+   "suites": null,
+   "banheiros": "2",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "ARRACÃO PARA LOCAÇÃO!\n🏢\nO imóvel conta com aproximadamente 70 m² e possui:\nRecepção;\n02 banheiros;\nCozinha;\nEscritório.\n💰\nValor do aluguel: R$ 1.200,00\nEntre em contato com a Milano Imóveis",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=93",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-jardim-dea-jacutinga-locacao-id-176"
   },
   {
    "codigo": "I9Z273",

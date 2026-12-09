@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 08/12/2026. Total: 102 imóveis.
+Atualizado em: 08/12/2026. Total: 104 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -1007,6 +1007,27 @@ O imóvel conta com:
 Valor do aluguel: R$ 890,00
 💚
 Fim do imóvel Cód. 88.
+============================================================
+Imóvel Cód. 94 — Loja / Ponto comercial para alugar no bairro Centro, Jacutinga/MG
+Código: 94
+Tipo: Loja / Ponto comercial
+Finalidade: Aluguel
+Bairro: Centro
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 1.500,00/mês
+Banheiros: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=94
+Descrição (imóvel Cód. 94, bairro Centro):
+SALA COMERCIAL PARA LOCAÇÃO!
+🏢
+O imóvel conta com:
+Sala comercial;
+Cozinha;
+Banheiro.
+💰
+Valor do aluguel: R$ 1.500,00
+Entre em contato com a Milano Imóveis
+Fim do imóvel Cód. 94.
 ============================================================
 Imóvel Cód. I9Z204 — Loja / Ponto comercial para alugar no bairro Centro, Jacutinga/MG
 Código: I9Z204
@@ -2041,6 +2062,28 @@ TERRENO: 312,5 m² (12,5 m x 25 m)
 💰
 VALOR: R$ 640.000,00
 Fim do imóvel Cód. I9Z346.
+============================================================
+Imóvel Cód. 93 — Galpão / Barracão para alugar no bairro Jardim Déa, Jacutinga/MG
+Código: 93
+Tipo: Galpão / Barracão
+Finalidade: Aluguel
+Bairro: Jardim Déa (também escrito Jardim Dea)
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 1.200,00/mês
+Banheiros: 2
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=93
+Descrição (imóvel Cód. 93, bairro Jardim Déa):
+ARRACÃO PARA LOCAÇÃO!
+🏢
+O imóvel conta com aproximadamente 70 m² e possui:
+Recepção;
+02 banheiros;
+Cozinha;
+Escritório.
+💰
+Valor do aluguel: R$ 1.200,00
+Entre em contato com a Milano Imóveis
+Fim do imóvel Cód. 93.
 ============================================================
 Imóvel Cód. I9Z273 — Galpão / Barracão para alugar no bairro Jardim Dea, Jacutinga/MG
 Código: I9Z273
