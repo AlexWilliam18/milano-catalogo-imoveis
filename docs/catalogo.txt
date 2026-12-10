@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 09/12/2026. Total: 104 imóveis.
+Atualizado em: 09/12/2026. Total: 103 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -850,27 +850,6 @@ Cozinha;
 VALOR: R$ 3.350,00
 Entre em contato com a Milano Imóveis
 Fim do imóvel Cód. 67.
-============================================================
-Imóvel Cód. I9Z252 — Galpão / Barracão para alugar no bairro Centro, Jacutinga/MG
-Código: I9Z252
-Tipo: Galpão / Barracão
-Finalidade: Aluguel
-Bairro: Centro
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 1.500,00/mês
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z252
-Descrição (imóvel Cód. I9Z252, bairro Centro):
-🏢 Barracão para locação
-Ótima opção para quem busca um espaço funcional e versátil!
-✨ O imóvel conta com:
-• Barracão amplo
-• Banheiro
-• Cozinha
-💼 Ideal para diferentes tipos de uso comercial ou armazenamento.
-💰 Valor: R$ 1.500,00
-📍 Espaço simples e prático, pronto para atender suas necessidades.
-📲 Para mais informações ou agendar uma visita, entre em contato.
-Fim do imóvel Cód. I9Z252.
 ============================================================
 Imóvel Cód. I9Z307 — Galpão / Barracão para alugar no bairro Centro, Jacutinga/MG
 Código: I9Z307
@@ -2896,6 +2875,33 @@ VALOR: R$ 1.200,00 + IPTU.
 💚
 Fim do imóvel Cód. 70.
 ============================================================
+Imóvel Cód. 95 — Casa para alugar no bairro Vila Esperança, Jacutinga/MG
+Código: 95
+Tipo: Casa
+Finalidade: Aluguel
+Bairro: Vila Esperança (também escrito Vila Esperanca)
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 1.400,00/mês
+Quartos: 3
+Banheiros: 1
+Vagas de garagem: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=95
+Descrição (imóvel Cód. 95, bairro Vila Esperança):
+🏡
+IMÓVEL DISPONÍVEL PARA LOCAÇÃO!
+O imóvel conta com:
+• 03 quartos;
+• Sala;
+• Cozinha;
+• Banheiro;
+• Área de serviço coberta;
+• Garagem coberta;
+• Cômodo externo nos fundos;
+• Espaço adicional para garagem de moto.
+💰
+Aluguel: R$ 1.400,00
+Fim do imóvel Cód. 95.
+============================================================
 Imóvel Cód. I9Z347 — Casa à venda no bairro Vila Nazaré, Jacutinga/MG
 Código: I9Z347
 Tipo: Casa
@@ -2952,23 +2958,3 @@ Um espaço que oferece comodidade e possibilidades para o seu negócio!
 💰
 Valor da locação: R$ 3.000,00.
 Fim do imóvel Cód. 76.
-============================================================
-Imóvel Cód. I9Z266 — Casa para alugar no bairro Vila Tonini, Jacutinga/MG
-Código: I9Z266
-Tipo: Casa
-Finalidade: Aluguel
-Bairro: Vila Tonini
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 700,00/mês
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z266
-Descrição (imóvel Cód. I9Z266, bairro Vila Tonini):
-🏠
-Sala com aproximadamente 20 m²
-✨ Ambiente simples, funcional e bem aproveitado
-🚿
-Banheiro privativo
-✔️ Praticidade para o dia a dia
-💡 Espaço compacto, ideal para quem busca comodidade e facilidade de manutenção
-💰
-Valor: R$ 700,00
-Fim do imóvel Cód. I9Z266.

@@ -1,7 +1,7 @@
 {
  "atualizado": "09/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 104,
+ "total": 103,
  "imoveis": [
   {
    "codigo": "82",
@@ -605,27 +605,6 @@
    "descricao": "🏢\nBARRACÃO COMERCIAL PARA LOCAÇÃO!\nÓtimo espaço para instalação do seu negócio!\nO imóvel conta com:\nBarracão com aproximadamente 200 m²;\nCozinha;\n01 banheiro.\n💰\nVALOR: R$ 3.350,00\nEntre em contato com a Milano Imóveis",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=67",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-centro-jacutinga-locacao-id-150"
-  },
-  {
-   "codigo": "I9Z252",
-   "tipo": "Galpão / Barracão",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Centro",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 1.500,00/mês",
-   "quartos": null,
-   "suites": null,
-   "banheiros": null,
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏢 Barracão para locação\nÓtima opção para quem busca um espaço funcional e versátil!\n✨ O imóvel conta com:\n• Barracão amplo\n• Banheiro\n• Cozinha\n💼 Ideal para diferentes tipos de uso comercial ou armazenamento.\n💰 Valor: R$ 1.500,00\n📍 Espaço simples e prático, pronto para atender suas necessidades.\n📲 Para mais informações ou agendar uma visita, entre em contato.",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z252",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-centro-jacutinga-locacao-id-25"
   },
   {
    "codigo": "I9Z307",
@@ -2208,6 +2187,27 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-vila-esperanca-jacutinga-locacao-id-153"
   },
   {
+   "codigo": "95",
+   "tipo": "Casa",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Vila Esperança",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.400,00/mês",
+   "quartos": "3",
+   "suites": null,
+   "banheiros": "1",
+   "vagas": "1",
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏡\nIMÓVEL DISPONÍVEL PARA LOCAÇÃO!\nO imóvel conta com:\n• 03 quartos;\n• Sala;\n• Cozinha;\n• Banheiro;\n• Área de serviço coberta;\n• Garagem coberta;\n• Cômodo externo nos fundos;\n• Espaço adicional para garagem de moto.\n💰\nAluguel: R$ 1.400,00",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=95",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-vila-esperanca-jacutinga-locacao-id-178"
+  },
+  {
    "codigo": "I9Z347",
    "tipo": "Casa",
    "finalidades": [
@@ -2248,27 +2248,6 @@
    "descricao": "🏢\nBARRACÃO PARA LOCAÇÃO – ÓTIMA OPORTUNIDADE!\nExcelente opção para quem busca um espaço amplo e versátil para instalar seu negócio ou desenvolver suas atividades comerciais.\nCaracterísticas do imóvel:\nBarracão amplo, com aproximadamente 150 m² de área interna.\nÁrea externa com aproximadamente 120 m².\nBanheiro.\nEscritório.\nCozinha.\nUm espaço que oferece comodidade e possibilidades para o seu negócio!\n💰\nValor da locação: R$ 3.000,00.",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=76",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-vila-toledo-jacutinga-locacao-id-159"
-  },
-  {
-   "codigo": "I9Z266",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Vila Tonini",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 700,00/mês",
-   "quartos": null,
-   "suites": null,
-   "banheiros": null,
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏠\nSala com aproximadamente 20 m²\n✨ Ambiente simples, funcional e bem aproveitado\n🚿\nBanheiro privativo\n✔️ Praticidade para o dia a dia\n💡 Espaço compacto, ideal para quem busca comodidade e facilidade de manutenção\n💰\nValor: R$ 700,00",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z266",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-vila-tonini-jacutinga-locacao-id-27"
   }
  ]
 }
