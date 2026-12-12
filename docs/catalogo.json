@@ -1,7 +1,7 @@
 {
  "atualizado": "12/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 105,
+ "total": 104,
  "imoveis": [
   {
    "codigo": "82",
@@ -161,27 +161,6 @@
    "descricao": "🏡\nCASA À VENDA – R$ 800.000,00\n•\n03 QUARTOS AMPLOS, SENDO 01 SUÍTE\n•\nSALA AMPLA\n•\nCOZINHA\n•\nBANHEIRO SOCIAL\n•\nCÔMODO EXTERNO COM BANHEIRO\n•\nÁREA DE SERVIÇO\n•\nGARAGEM COBERTA AMPLA\n🚗\nÁrea do terreno:\n257 m²\nÁrea construída:\n195 m²\nDocumentação em dia\n💰\nVALOR: R$ 800.000,00",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z342",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-3-quartos-cel-renno-jacutinga-venda-id-71"
-  },
-  {
-   "codigo": "I9Z350",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Cel Renno",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 1.100,00/mês",
-   "quartos": "2",
-   "suites": null,
-   "banheiros": "1",
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏡\nIMÓVEL PARA LOCAÇÃO\n• 02 quartos\n• Sala\n• Cozinha\n• Banheiro\n• Área de serviço\n• Pequeno cômodo no fundo\n💰\nValor: R$ 1.100,00",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z350",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-cel-renno-jacutinga-locacao-id-79"
   },
   {
    "codigo": "30",
@@ -628,6 +607,27 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-centro-jacutinga-locacao-id-150"
   },
   {
+   "codigo": "98",
+   "tipo": "Galpão / Barracão",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Centro",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 1.700,00/mês",
+   "quartos": null,
+   "suites": null,
+   "banheiros": "2",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏢\nBARRACÃO PARA LOCAÇÃO!\nExcelente opção para quem procura um espaço amplo e funcional para seu negócio!\nO imóvel conta com:\n· Aproximadamente 100 m²;\n· 02 banheiros;\n· Cozinha.\n💰\nValor: R$ 1.700,00\n📲 Entre em contato com a Milano Imóveis e agende sua visita!",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=98",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-centro-jacutinga-locacao-id-181"
+  },
+  {
    "codigo": "I9Z307",
    "tipo": "Galpão / Barracão",
    "finalidades": [
@@ -857,27 +857,6 @@
    "descricao": "Sala comercial com aproximadamente\n50 m²\n, ideal para\nescritório, consultório ou atendimento profissional\n.\n📌\nO imóvel dispõe de:\n• 02 Banheiros\n• Cozinha\nAmbiente funcional e bem distribuído, perfeito para seu negócio.\n📞\nInformações:\nMilano Imóveis\n☎️ (35) 3443-1347",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z220",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-20"
-  },
-  {
-   "codigo": "I9Z301",
-   "tipo": "Loja / Ponto comercial",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Centro",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 750,00/mês",
-   "quartos": null,
-   "suites": null,
-   "banheiros": null,
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏢\nSALA COMERCIAL PARA LOCAÇÃO\nExcelente oportunidade para o seu negócio!\nO imóvel dispõe de:\nSala comercial;\nBanheiro;\nCozinha.\nIdeal para escritórios, consultórios, pequenos comércios e prestadores de serviços.\n💰\nValor do aluguel:\nR$ 750,00\n📞 Entre em contato para mais informações ou agende uma visita!",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z301",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-42"
   },
   {
    "codigo": "I9Z329",
@@ -1176,27 +1155,6 @@
    "descricao": "🏢\nBARRACÃO DISPONÍVEL PARA LOCAÇÃO!\nEspaço amplo e funcional, ideal para empresas e diferentes tipos de atividades comerciais.\n🔹\nAproximadamente 250 m²\n🔹\nCozinha\n🔹\n02 banheiros\n💰\nValor da locação: R$ 3.350,00\n📲 Entre em contato com a\nMilano I",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=38",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-coronel-renno-jacutinga-locacao-id-121"
-  },
-  {
-   "codigo": "I9Z326",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Cristo Rei",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 720,00/mês",
-   "quartos": "2",
-   "suites": null,
-   "banheiros": "1",
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏡\nÓtima oportunidade de locação!\n• 02 Quartos\n• Sala\n• Cozinha\n• Banheiro\n• Área de Serviço\n• Quintal\n💰\nValor: R$ 720,00\nEntre em contato para mais informações.",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z326",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-cristo-rei-jacutinga-locacao-id-57"
   },
   {
    "codigo": "36",
@@ -1781,6 +1739,27 @@
    "descricao": "03 QUARTOS SENDO A SUITE COM ESPAÇO PARA CLOSET\nBANHEIRO SOCIAL\nSALA AMPLA COM PÉ DIREITO ALTO\nCOZINHA MODERNA COM TORNEIRA GOURMET\nÁREA DE LAZER COM BANCADA EM MÁRMORE PRETO COM CHURRASQUEIRA, PISCINA COM CASCAT\nBANHEIRO DA ÁREA DE LAZER\nÁREA DE SERVIÇO COBERTA\nGARAGEM COBERTA\nQUINTAL TODO COM REVESTIMENTO\nACABAMENTOS DE PRIMEIRA\nFACHADA MODERNA COM LINDO JARDIM",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z11",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-nova-jacutinga-jacutinga-200m2-venda-id-2"
+  },
+  {
+   "codigo": "99",
+   "tipo": "Loja / Ponto comercial",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Nova Jacutinga",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 2.500,00/mês",
+   "quartos": "1",
+   "suites": null,
+   "banheiros": "2",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "🏢\nBARRACÃO PARA LOCAÇÃO!\nEspaço amplo e versátil, ideal para quem busca praticidade e estrutura para seu negócio!\nO imóvel conta com:\n· Aproximadamente 100 m²;\n· 02 banheiros;\n· Cozinha industrial com tubulação para gás;\n· Ampla área de serviço;\n· 01 quarto que pode ser utilizado como escritório ou depósito.\n💰\nValor: R$ 2.500,00\n📲 Entre em contato com a Milano Imóveis e agende sua visita!",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=99",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-1-quartos-nova-jacutinga-jacutinga-locacao-id-182"
   },
   {
    "codigo": "I9Z14",
