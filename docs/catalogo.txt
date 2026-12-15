@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 14/12/2026. Total: 104 imóveis.
+Atualizado em: 15/12/2026. Total: 102 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -596,31 +596,6 @@ Aluguel: R$ 890,00
 📲 Entre em contato com a Milano Imóveis
 Fim do imóvel Cód. 85.
 ============================================================
-Imóvel Cód. I9Z272 — Casa para alugar no bairro Centro, Jacutinga/MG
-Código: I9Z272
-Tipo: Casa
-Finalidade: Aluguel
-Bairro: Centro
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 3.000,00/mês
-Suítes: 4
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z272
-Descrição (imóvel Cód. I9Z272, bairro Centro):
-🏡 Imóvel amplo, moderno e muito bem estruturado, ideal para quem busca conforto e sofisticação, contendo:
-• 04 quartos, todos suítes (sendo 02 com guarda-roupa embutido);
-• Sala espaçosa;
-• Lavabo;
-• Cozinha com móveis planejados;
-• Sala de jantar;
-• Área de serviço;
-• Banheiro externo;
-• Garagem coberta para 02 veículos.
-✨ Excelente opção para quem valoriza conforto, organização e ambientes bem planejados.
-💰
-Valor do aluguel: R$ 3.000,00
-📞 Entre em contato com nossa imobiliária para mais informações
-Fim do imóvel Cód. I9Z272.
-============================================================
 Imóvel Cód. I9Z316 — Casa para alugar no bairro Centro, Jacutinga/MG
 Código: I9Z316
 Tipo: Casa
@@ -782,31 +757,6 @@ Localização estratégica;
 Estrutura versátil.
 Valor da locação: R$ 20,00 por m².
 Fim do imóvel Cód. 22.
-============================================================
-Imóvel Cód. 27 — Galpão / Barracão para alugar no bairro Centro, Jacutinga/MG
-Código: 27
-Tipo: Galpão / Barracão
-Finalidade: Aluguel
-Bairro: Centro
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 3.700,00/mês
-Banheiros: 1
-Área total: 304 m²
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=27
-Descrição (imóvel Cód. 27, bairro Centro):
-🏢
-GALPÃO COMERCIAL PARA LOCAÇÃO
-📐
-304 m² de área
-🚻
-01 banheiro
-Espaço amplo e versátil, ideal para empresas que buscam praticidade e uma estrutura adequada para suas atividades.
-💰
-Locação: R$ 3.700,00/mês
-📲 Entre em contato com a
-Milano Imóveis
-e agende uma visita!
-Fim do imóvel Cód. 27.
 ============================================================
 Imóvel Cód. 39 — Galpão / Barracão para alugar no bairro Centro, Jacutinga/MG
 Código: 39

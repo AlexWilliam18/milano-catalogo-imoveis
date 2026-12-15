@@ -1,7 +1,7 @@
 {
- "atualizado": "14/12/2026",
+ "atualizado": "15/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 104,
+ "total": 102,
  "imoveis": [
   {
    "codigo": "82",
@@ -408,27 +408,6 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-1-quartos-centro-jacutinga-locacao-id-168"
   },
   {
-   "codigo": "I9Z272",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Centro",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 3.000,00/mês",
-   "quartos": null,
-   "suites": "4",
-   "banheiros": null,
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏡 Imóvel amplo, moderno e muito bem estruturado, ideal para quem busca conforto e sofisticação, contendo:\n• 04 quartos, todos suítes (sendo 02 com guarda-roupa embutido);\n• Sala espaçosa;\n• Lavabo;\n• Cozinha com móveis planejados;\n• Sala de jantar;\n• Área de serviço;\n• Banheiro externo;\n• Garagem coberta para 02 veículos.\n✨ Excelente opção para quem valoriza conforto, organização e ambientes bem planejados.\n💰\nValor do aluguel: R$ 3.000,00\n📞 Entre em contato com nossa imobiliária para mais informações",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z272",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-centro-jacutinga-locacao-id-28"
-  },
-  {
    "codigo": "I9Z316",
    "tipo": "Casa",
    "finalidades": [
@@ -542,27 +521,6 @@
    "descricao": "Barracão para Locação | 4.000 m²\nAmplo espaço e localização estratégica para sua empresa.\nBarracão com\n4.000 m² de área\ne\npé-direito de 8 metros\n, ideal para indústrias, transportadoras, empresas de logística, depósitos e centros de distribuição.\nLocalizado\nàs margens da rodovia e próximo ao centro da cidade\n, oferece fácil acesso para caminhões e veículos de grande porte, além de praticidade para colaboradores, clientes e fornecedores.\n4.000 m² de área;\nPé-direito de 8 metros;\nFácil acesso para veículos de grande porte;\nLocalização estratégica;\nEstrutura versátil.\nValor da locação: R$ 20,00 por m².",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=22",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-centro-jacutinga-4000m2-locacao-id-105"
-  },
-  {
-   "codigo": "27",
-   "tipo": "Galpão / Barracão",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Centro",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 3.700,00/mês",
-   "quartos": null,
-   "suites": null,
-   "banheiros": "1",
-   "vagas": null,
-   "area_total": "304 m²",
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏢\nGALPÃO COMERCIAL PARA LOCAÇÃO\n📐\n304 m² de área\n🚻\n01 banheiro\nEspaço amplo e versátil, ideal para empresas que buscam praticidade e uma estrutura adequada para suas atividades.\n💰\nLocação: R$ 3.700,00/mês\n📲 Entre em contato com a\nMilano Imóveis\ne agende uma visita!",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=27",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-centro-jacutinga-304m2-locacao-id-110"
   },
   {
    "codigo": "39",
