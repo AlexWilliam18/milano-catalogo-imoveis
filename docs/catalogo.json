@@ -1,7 +1,7 @@
 {
  "atualizado": "16/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 102,
+ "total": 101,
  "imoveis": [
   {
    "codigo": "82",
@@ -1035,7 +1035,7 @@
    "bairro": "Coronel Renno",
    "cidade": "Jacutinga/MG",
    "valor_venda": null,
-   "valor_aluguel": "R$ 1.300,00/mês",
+   "valor_aluguel": "R$ 1.100,00/mês",
    "quartos": "2",
    "suites": null,
    "banheiros": "1",
@@ -1043,7 +1043,7 @@
    "area_total": null,
    "area_construida": null,
    "itens": [],
-   "descricao": "🏡\nCASA PARA LOCAÇÃO\n• 02 quartos;\n• Sala;\n• Cozinha;\n• Banheiro;\n• Área de serviço;\n• Pequeno cômodo externo nos fundos;\n• Quintal;\n• Garagem coberta.\n💰\nVALOR: R$ 1.300,00",
+   "descricao": "🏡\nCASA PARA LOCAÇÃO\n• 02 quartos;\n• Sala;\n• Cozinha;\n• Banheiro;\n• Área de serviço;\n• Pequeno cômodo externo nos fundos;\n• Quintal;\n• Garagem coberta.\n💰\nVALOR: R$ 1.100,00",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=77",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-coronel-renno-jacutinga-locacao-id-160"
   },
@@ -1975,27 +1975,6 @@
    "descricao": "🏡 Terreno disponível para venda no Recanto das Águas!\nUm lugar incrível, com natureza, tranquilidade e vista privilegiada.\n💰 Valor: R$180.000,00\n📍 Aproveite a oportunidade de garantir seu espaço em um dos locais mais desejados da cidade!",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z172",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/lote-terreno-recanto-das-aguas-jacutinga-4888m2-venda-id-9"
-  },
-  {
-   "codigo": "91",
-   "tipo": "Casa",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "São Luiz",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 650,00/mês",
-   "quartos": "2",
-   "suites": null,
-   "banheiros": "1",
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏡\nImóvel para locação!\nO imóvel conta com:\n. 02 quartos;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço;\n. Pequeno quintal.\n💰\nValor do aluguel: R$ 650,00",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=91",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-sao-luiz-jacutinga-locacao-id-174"
   },
   {
    "codigo": "11",
