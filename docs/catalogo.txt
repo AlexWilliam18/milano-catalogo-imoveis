@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 17/12/2026. Total: 101 imóveis.
+Atualizado em: 17/12/2026. Total: 99 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -862,33 +862,6 @@ R$ 20,00 por m²
 📞 C
 onheça essa excelente oportunidade para o seu negócio!
 Fim do imóvel Cód. I9Z307.
-============================================================
-Imóvel Cód. I9Z333 — Galpão / Barracão para alugar no bairro Centro, Jacutinga/MG
-Código: I9Z333
-Tipo: Galpão / Barracão
-Finalidade: Aluguel
-Bairro: Centro
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 4.500,00/mês
-Banheiros: 4
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z333
-Descrição (imóvel Cód. I9Z333, bairro Centro):
-🏢
-IMÓVEL COMERCIAL PARA LOCAÇÃO
-🏢
-📍
-Pavimento Superior – aproximadamente 290m²
-• 02 Banheiros;
-• Cozinha.
-📍
-Pavimento Inferior – aproximadamente 120m²
-• 02 Banheiros;
-• Escritório.
-✨ Amplo espaço, ideal para empresas, escritórios, clínicas, academias e diversos segmentos comerciais.
-💰
-Valor do aluguel: R$ 4.500,00
-.
-Fim do imóvel Cód. I9Z333.
 ============================================================
 Imóvel Cód. I9Z353 — Galpão / Barracão para alugar no bairro Centro, Jacutinga/MG
 Código: I9Z353
@@ -2747,32 +2720,6 @@ Descrição (imóvel Cód. 80, bairro Vale das Primaveras):
 . Quintal.
 💰 VALOR: R$ 1.350,00 (IPTU INCLUSO).
 Fim do imóvel Cód. 80.
-============================================================
-Imóvel Cód. 86 — Casa para alugar no bairro Vale das Primaveras, Jacutinga/MG
-Código: 86
-Tipo: Casa
-Finalidade: Aluguel
-Bairro: Vale das Primaveras
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 1.250,00/mês
-Quartos: 2
-Banheiros: 1
-Vagas de garagem: 2
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=86
-Descrição (imóvel Cód. 86, bairro Vale das Primaveras):
-🏡
-Imóvel disponível para locação!
-O imóvel conta com:
-. 02 quartos;
-. Sala;
-. Cozinha;
-. Banheiro;
-. Área de serviço coberta;
-. Garagem coberta para 02 carros.
-💰
-Valor do aluguel: R$ 1.250,00
-📲 Entre em contato com a Milano Imóveis
-Fim do imóvel Cód. 86.
 ============================================================
 Imóvel Cód. I9Z312 — Casa para alugar no bairro Vale das Primaveras, Jacutinga/MG
 Código: I9Z312
