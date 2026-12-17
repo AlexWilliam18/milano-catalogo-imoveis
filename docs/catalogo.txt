@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 17/12/2026. Total: 99 imóveis.
+Atualizado em: 17/12/2026. Total: 98 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -1375,31 +1375,6 @@ O imóvel conta com:
 Valor do aluguel: R$ 1.800,00
 💚
 Fim do imóvel Cód. 87.
-============================================================
-Imóvel Cód. 38 — Galpão / Barracão para alugar no bairro Coronel Renno, Jacutinga/MG
-Código: 38
-Tipo: Galpão / Barracão
-Finalidade: Aluguel
-Bairro: Coronel Renno
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 3.350,00/mês
-Banheiros: 2
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=38
-Descrição (imóvel Cód. 38, bairro Coronel Renno):
-🏢
-BARRACÃO DISPONÍVEL PARA LOCAÇÃO!
-Espaço amplo e funcional, ideal para empresas e diferentes tipos de atividades comerciais.
-🔹
-Aproximadamente 250 m²
-🔹
-Cozinha
-🔹
-02 banheiros
-💰
-Valor da locação: R$ 3.350,00
-📲 Entre em contato com a
-Milano I
-Fim do imóvel Cód. 38.
 ============================================================
 Imóvel Cód. 36 — Chácara para alugar no bairro Estrada Jacutinga x Monte Sião, Jacutinga/MG
 Código: 36

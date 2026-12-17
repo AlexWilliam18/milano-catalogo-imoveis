@@ -1,7 +1,7 @@
 {
  "atualizado": "17/12/2026",
  "fonte": "https://www.imobiliariamilano.com.br",
- "total": 99,
+ "total": 98,
  "imoveis": [
   {
    "codigo": "82",
@@ -1071,27 +1071,6 @@
    "descricao": "🏡\nImóvel disponível para locação!\nO imóvel conta com:\n. 02 quartos;\n. Sala;\n. Cozinha;\n. Banheiro;\n. Área de serviço coberta;\n. Área de lazer com banheiro e churrasqueira;\n. Piscina.\n💰\nValor do aluguel: R$ 1.800,00\n💚",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=87",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/casa-2-quartos-coronel-renno-jacutinga-locacao-id-170"
-  },
-  {
-   "codigo": "38",
-   "tipo": "Galpão / Barracão",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Coronel Renno",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 3.350,00/mês",
-   "quartos": null,
-   "suites": null,
-   "banheiros": "2",
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏢\nBARRACÃO DISPONÍVEL PARA LOCAÇÃO!\nEspaço amplo e funcional, ideal para empresas e diferentes tipos de atividades comerciais.\n🔹\nAproximadamente 250 m²\n🔹\nCozinha\n🔹\n02 banheiros\n💰\nValor da locação: R$ 3.350,00\n📲 Entre em contato com a\nMilano I",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=38",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-coronel-renno-jacutinga-locacao-id-121"
   },
   {
    "codigo": "36",
