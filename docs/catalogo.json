@@ -712,6 +712,27 @@
    "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-186"
   },
   {
+   "codigo": "104",
+   "tipo": "Loja / Ponto comercial",
+   "finalidades": [
+    "Aluguel"
+   ],
+   "bairro": "Centro",
+   "cidade": "Jacutinga/MG",
+   "valor_venda": null,
+   "valor_aluguel": "R$ 900,00/mês",
+   "quartos": null,
+   "suites": null,
+   "banheiros": "1",
+   "vagas": null,
+   "area_total": null,
+   "area_construida": null,
+   "itens": [],
+   "descricao": "LOJA COMERCIAL;\n· Espaço interno para comércio;\n· 01 banheiro.\n💰\nVALOR: R$ 900,00",
+   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=104",
+   "pagina": "https://www.imobiliariamilano.com.br/imovel/loja-centro-jacutinga-locacao-id-187"
+  },
+  {
    "codigo": "57",
    "tipo": "Loja / Ponto comercial",
    "finalidades": [
@@ -1891,27 +1912,6 @@
    "descricao": "BARRACÃO COM APROXIMADAMENTO 450m²\n4 BANHEIROS\n2 COZINHAS\nESCRITÓRIO\nDOCA PARA CARGA E DESCARGA\nESTACIONAMENTO\nENERGIA TRIFÁSICA",
    "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z211",
    "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-portal-das-estancias-jacutinga-450m2-locacao-id-17"
-  },
-  {
-   "codigo": "I9Z276",
-   "tipo": "Galpão / Barracão",
-   "finalidades": [
-    "Aluguel"
-   ],
-   "bairro": "Portal das Estâncias",
-   "cidade": "Jacutinga/MG",
-   "valor_venda": null,
-   "valor_aluguel": "R$ 3.330,00/mês",
-   "quartos": null,
-   "suites": null,
-   "banheiros": null,
-   "vagas": null,
-   "area_total": null,
-   "area_construida": null,
-   "itens": [],
-   "descricao": "🏢✨ Excelente opção para instalar ou expandir o seu negócio!\n• Barracão com aproximadamente 160 m²;\n• Espaço amplo e funcional;\n• Cozinha;\n• Banheiro;\n• Ideal para depósito, oficina, produção, comércio ou empresa de diversos segmentos;\n• Imóvel com ótimo espaço para atender às necessidades do seu negócio com praticidade e comodidade.\n💰\nValor do aluguel: R$ 3.330,00",
-   "link": "https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z276",
-   "pagina": "https://www.imobiliariamilano.com.br/imovel/galpao-portal-das-estancias-jacutinga-locacao-id-31"
   },
   {
    "codigo": "I9Z303",

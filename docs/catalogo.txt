@@ -972,6 +972,23 @@ VALOR: R$ 1.500,00
 💚
 Fim do imóvel Cód. 103.
 ============================================================
+Imóvel Cód. 104 — Loja / Ponto comercial para alugar no bairro Centro, Jacutinga/MG
+Código: 104
+Tipo: Loja / Ponto comercial
+Finalidade: Aluguel
+Bairro: Centro
+Cidade: Jacutinga/MG
+Valor do aluguel: R$ 900,00/mês
+Banheiros: 1
+Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=104
+Descrição (imóvel Cód. 104, bairro Centro):
+LOJA COMERCIAL;
+· Espaço interno para comércio;
+· 01 banheiro.
+💰
+VALOR: R$ 900,00
+Fim do imóvel Cód. 104.
+============================================================
 Imóvel Cód. 57 — Loja / Ponto comercial para alugar no bairro Centro, Jacutinga/MG
 Código: 57
 Tipo: Loja / Ponto comercial
@@ -2501,26 +2518,6 @@ DOCA PARA CARGA E DESCARGA
 ESTACIONAMENTO
 ENERGIA TRIFÁSICA
 Fim do imóvel Cód. I9Z211.
-============================================================
-Imóvel Cód. I9Z276 — Galpão / Barracão para alugar no bairro Portal das Estâncias, Jacutinga/MG
-Código: I9Z276
-Tipo: Galpão / Barracão
-Finalidade: Aluguel
-Bairro: Portal das Estâncias (também escrito Portal das Estancias)
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 3.330,00/mês
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=I9Z276
-Descrição (imóvel Cód. I9Z276, bairro Portal das Estâncias):
-🏢✨ Excelente opção para instalar ou expandir o seu negócio!
-• Barracão com aproximadamente 160 m²;
-• Espaço amplo e funcional;
-• Cozinha;
-• Banheiro;
-• Ideal para depósito, oficina, produção, comércio ou empresa de diversos segmentos;
-• Imóvel com ótimo espaço para atender às necessidades do seu negócio com praticidade e comodidade.
-💰
-Valor do aluguel: R$ 3.330,00
-Fim do imóvel Cód. I9Z276.
 ============================================================
 Imóvel Cód. I9Z303 — Galpão / Barracão para alugar no bairro Portal das Estâncias, Jacutinga/MG
 Código: I9Z303
