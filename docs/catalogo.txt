@@ -1,5 +1,5 @@
 CATÁLOGO DE IMÓVEIS — Milano Aluguel e Venda de Imóveis
-Atualizado em: 19/12/2026. Total: 103 imóveis.
+Atualizado em: 19/12/2026. Total: 101 imóveis.
 
 ============================================================
 Imóvel Cód. 82 — Casa para alugar no bairro Bom Conselho, Jacutinga/MG
@@ -226,29 +226,6 @@ Documentação em dia
 💰
 VALOR: R$ 800.000,00
 Fim do imóvel Cód. I9Z342.
-============================================================
-Imóvel Cód. 100 — Apartamento para alugar no bairro Centro, Jacutinga/MG
-Código: 100
-Tipo: Apartamento
-Finalidade: Aluguel
-Bairro: Centro
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 1.350,00/mês
-Quartos: 2
-Suítes: 1
-Banheiros: 1
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=100
-Descrição (imóvel Cód. 100, bairro Centro):
-IMÓVEL PARA LOCAÇÃO!
-🏡
-· 02 quartos, sendo 01 suíte;
-· Sala;
-· Cozinha;
-· Banheiro social;
-· Área de serviço.
-VALOR: R$ 1.350,00
-💚
-Fim do imóvel Cód. 100.
 ============================================================
 Imóvel Cód. 101 — Apartamento para alugar no bairro Centro, Jacutinga/MG
 Código: 101
@@ -1456,33 +1433,6 @@ São 180m² de construção em um terreno de 250m²
 Valor: R$ 850.000,00
 📲 Entre em contato com a Milano Imóveis e agende sua visita!
 Fim do imóvel Cód. 84.
-============================================================
-Imóvel Cód. 87 — Casa para alugar no bairro Coronel Rennó, Jacutinga/MG
-Código: 87
-Tipo: Casa
-Finalidade: Aluguel
-Bairro: Coronel Rennó (também escrito Coronel Renno)
-Cidade: Jacutinga/MG
-Valor do aluguel: R$ 1.800,00/mês
-Quartos: 2
-Banheiros: 1
-Itens do imóvel: Piscina, Área de Lazer, Churrasqueira
-Link do imóvel: https://www.imobiliariamilano.com.br/imoveis?codigo=87
-Descrição (imóvel Cód. 87, bairro Coronel Rennó):
-🏡
-Imóvel disponível para locação!
-O imóvel conta com:
-. 02 quartos;
-. Sala;
-. Cozinha;
-. Banheiro;
-. Área de serviço coberta;
-. Área de lazer com banheiro e churrasqueira;
-. Piscina.
-💰
-Valor do aluguel: R$ 1.800,00
-💚
-Fim do imóvel Cód. 87.
 ============================================================
 Imóvel Cód. 36 — Chácara para alugar no bairro Estrada Jacutinga x Monte Sião, Jacutinga/MG
 Código: 36
